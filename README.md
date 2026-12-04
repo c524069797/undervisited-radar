@@ -38,7 +38,7 @@ where nothing broke out.
 
 ## Layout
 
-- `main.py` — the entrypoint, packed from `engine.py` with the kit's own `makefun compress`
+- `main.py` — the entrypoint, plain Python source as committed, standard library only
 - `LICENSE` — MIT
 - `.makefun/owner.json` — the wallet that claims a prize
 
